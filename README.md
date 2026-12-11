@@ -1,3 +1,9 @@
+> **My role (gabalja)** — Infrastructure & ranking system
+> - Dockerized the services and ran them with Docker Compose; Jenkins CI/CD; Nginx; HTTPS/DNS with Let's Encrypt
+> - Redis-based real-time ranking with tiered rewards (titles, achievements, skins)
+> - Ran the service for about a year after the project: 2,000+ cumulative sign-ups (guests included). The service is now shut down.
+> - SSAFY project Excellence Award (1st in class), Apr 2024
+
 <h1 align="center">NoColored - Back-End</h1>
 <img alt="게임 시작 화면" src="https://github.com/NoColored/.github/blob/main/profile/docs/images/main/view/landing_fullScreen.png" width="100%" height="100%"/>
 
